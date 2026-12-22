@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment Deadline Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Assignment Deadline Tracker</h1>
+      <p id="today"></p>
+    </header>
+    <form>
+      <label>Assignment
+        <input id="title" placeholder="e.g. Biology lab report" required maxlength="120">
+      </label>
+      <label>Due date
+        <input id="due" type="date" required max="9999-12-31">
+      </label>
+      <button id="submit" class="primary">Add assignment</button>
+      <button id="cancel" type="button" hidden>Cancel</button>
+    </form>
+    <p id="warning" role="alert" hidden></p>
+    <section aria-label="Assignments">
+      <div id="filters">
+        <button aria-pressed="true">All <span>0</span></button>
+        <button aria-pressed="false">Pending <span>0</span></button>
+        <button aria-pressed="false">Completed <span>0</span></button>
+      </div>
+      <ul></ul>
+      <p id="empty" role="status"></p>
+    </section>
+    <template>
+      <li>
+        <input type="checkbox">
+        <div>
+          <strong></strong>
+          <p></p>
+        </div>
+        <button>Edit</button>
+        <button class="delete">Delete</button>
+      </li>
+    </template>
+  </main>
+</body>
+</html>
